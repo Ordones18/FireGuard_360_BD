@@ -31,7 +31,17 @@ FireGuard_360_BD/
 
 ## Capturas de pantalla
 
-[Agregar captura aquí]
+<img width="540" height="499" alt="image" src="https://github.com/user-attachments/assets/6e5c212d-a7a9-47a1-82f1-60690883975b" />
+<img width="705" height="376" alt="image" src="https://github.com/user-attachments/assets/404d3c8b-048e-4189-ad45-53b663c7e384" />
+<img width="658" height="367" alt="image" src="https://github.com/user-attachments/assets/695b2329-17ee-4ac9-b515-db815201316b" />
+<img width="662" height="394" alt="image" src="https://github.com/user-attachments/assets/ae67a0f3-efe3-46dc-b9e8-3bd5a343b768" />
+<img width="595" height="483" alt="image" src="https://github.com/user-attachments/assets/dfec7702-54b6-44f1-972e-391299abe1ea" />
+<img width="706" height="579" alt="image" src="https://github.com/user-attachments/assets/417f7ffc-0710-476e-a361-eee7c10ab61f" />
+
+
+
+
+
 
 ## Instalación y ejecución local
 
